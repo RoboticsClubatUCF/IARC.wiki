@@ -9,4 +9,4 @@ _this includes setup and installation of required software_
   - [Download](http://opencv.org/downloads.html)
     - get 3.1, it's the latest and compatible with more OS's and languages
   - Setup for Visual Studio 2015:
-    - <iframe width="1280" height="720" src="https://www.youtube.com/embed/7SM5OD2pZKY" frameborder="0" allowfullscreen></iframe>
+    [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/7SM5OD2pZKY/0.jpg)](https://www.youtube.com/watch?v=7SM5OD2pZKY)
