@@ -195,7 +195,7 @@ Some text to show that the reference links can follow later.
 
 <p><a href="https://www.mozilla.org">I'm a reference-style link</a></p>
 
-<p><a href="../blob/master/LICENSE">I'm a relative reference to a repository file</a></p>
+<p><a href="../blob/master/README.md">I'm a relative reference to a repository file</a></p>
 
 <p><a href="http://slashdot.org">You can use numbers for reference-style link definitions</a></p>
 
