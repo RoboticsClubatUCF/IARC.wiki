@@ -1,6 +1,5 @@
-#Learning Resources
-    this includes setup and installation of required software
-------
+
+_this includes setup and installation of required software_
 - ROS
   - [ROS Wiki] (http://wiki.ros.org/ROS/Tutorials)
   - [Erle Robotics] (http://docs.erlerobotics.com/robot_operating_system)
