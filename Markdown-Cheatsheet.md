@@ -2,7 +2,7 @@
   <body class="logged-in  env-production windows vis-public">
 <div class="gh-header">
   <div class="gh-header-show">
-    <h1 class="gh-header-title instapaper_title">Markdown Cheatsheet</h1>
+    <!--<h1 class="gh-header-title instapaper_title">Markdown Cheatsheet</h1>-->
   </div>
 </div>
 <div id="wiki-content" class="wiki-content">
