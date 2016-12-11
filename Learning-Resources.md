@@ -10,3 +10,6 @@ _this includes setup and installation of required software_
     - get 3.1, it's the latest and compatible with more OS's and languages
   - Setup for Visual Studio 2015:
     [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/7SM5OD2pZKY/0.jpg)](https://www.youtube.com/watch?v=7SM5OD2pZKY)
+- Python
+  - [Python Reddit Resources](https://www.reddit.com/r/learnpython/wiki/index)
+    - This has a lot of info on really everything you need to learn. I'll break this down into more links after I use some of them myself
