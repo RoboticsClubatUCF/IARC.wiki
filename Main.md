@@ -1,2 +1,0 @@
-# IARC-UCF
-Learning Resources
